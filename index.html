@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anderson Medeiros Santana · Produtos B2B</title>
+<meta name="description" content="Anderson Medeiros Santana, Analista de Produtos, Business Analyst e Pré-vendas B2B. Cases de produto, CapEx, CRM e IA aplicada a produtos, processos e automações.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anderson Medeiros Santana · Produtos B2B">
+<meta property="og:description" content="Conduzo produtos B2B da estratégia à execução, com retorno mensurável para o negócio. 7 cases reais de produto, CapEx, CRM e IA.">
+<meta property="og:url" content="https://andersonmsantana.vercel.app/">
+<meta property="og:image" content="https://andersonmsantana.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direto, com números, uma opinião por seção
+   IDEA: um projeto de obra bem executado: cimento queimado como base, azul cobalto como a estrutura, laranja de sinalização onde está o resultado
+   PICTURE: notebook com o agente virtual digitando respostas ligadas aos cases
+   COLOUR and TYPE: cimento claro #dddbd6, cobalto #1f3fd6, laranja #ff5b2e, tinta #12182b; Red Hat Display 800 + Red Hat Text
+   LAYOUT: bandas alternadas cimento, papel, cobalto e tinta, cada uma com uma função; contato em laranja fecha a página */
+:root{color-scheme:light;--bg:#dddbd6;--paper:#f6f5f2;--ink:#12182b;--mut:#4b5163;--line:#c4c1ba;--b:#1f3fd6;--c:#0c7f86;--y:#ff5b2e;--r:#12182b;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='1200'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .3 0 0 0 0 .3 0 0 0 .7 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.5'/%3E%3C/svg%3E");background-size:260px 260px,cover;background-attachment:scroll,fixed}
+a{color:inherit}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.08;font-weight:800;max-width:22ch}
+h3{font-size:20px;line-height:1.25;font-weight:700}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.paper{background:var(--paper)}
+.cobalt{background:var(--b);color:#fff}
+.ink{background:var(--ink);color:#fff}
+.kick{color:var(--b);font-weight:700;font-size:15px;margin-bottom:10px}
+.cobalt .kick,.ink .kick{color:#ffb39a}
+.lead{color:var(--mut);font-size:17px;max-width:62ch;margin-top:14px}
+.cobalt .lead{color:#dfe5ff}
+nav{position:sticky;top:0;z-index:9;background:rgba(221,219,214,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px)}
+.logo{font:800 22px "Red Hat Display",system-ui,sans-serif;text-decoration:none;color:var(--b)}.logo span{color:var(--y)}
+.links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;color:var(--mut);padding:10px 12px;border-radius:8px;font-weight:600}
+.links a:hover,.links a:focus-visible{color:var(--ink);background:rgba(255,255,255,.6)}
+:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.hero{padding-top:clamp(36px,5vw,72px)}
+.name{font:800 clamp(42px,7.6vw,100px)/.95 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.025em;color:var(--ink)}
+.name span{display:block;color:var(--b)}
+.name span::after{content:".";color:var(--y)}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.role{font:700 19px/1.4 "Red Hat Display",system-ui,sans-serif;color:var(--b)}
+.tag{font:500 clamp(20px,2.4vw,26px)/1.35 "Red Hat Display",system-ui,sans-serif;margin-top:14px;max-width:26ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--y);color:var(--ink);border-color:var(--y)}
+.btn:hover{transform:translateY(-1px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.7);color:var(--mut);white-space:nowrap;border:1px solid var(--line)}
+.fig{position:relative;min-height:420px}
+.fig{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.lap{position:relative;width:min(100%,560px)}
+.scr{background:#0c1226;border:10px solid #1d2230;border-bottom-width:14px;border-radius:16px 16px 6px 6px;aspect-ratio:16/9.2;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4),inset 0 0 0 1px #2c3346}
+.base{height:16px;margin:0 -7%;background:linear-gradient(#c9ccd3,#8c919b);border-radius:0 0 18px 18px;position:relative}
+.base::before{content:"";position:absolute;left:50%;top:0;width:18%;height:6px;transform:translateX(-50%);background:#a7abb4;border-radius:0 0 8px 8px}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#151c36;font-size:13px;color:#b9c4e8}
+.bar i{width:9px;height:9px;border-radius:50%;background:#e8452c}.bar i+i{background:#f7e463}.bar i+i+i{background:#5fd0d4;margin-right:6px}
+.bar b{margin-left:auto;font-weight:500;color:#5fd0d4}
+.chat{flex:1;padding:clamp(12px,2.4vw,22px);display:flex;flex-direction:column;gap:12px;font-size:clamp(13px,1.5vw,15px);line-height:1.5}
+.q{align-self:flex-end;max-width:82%;background:#23439a;border-radius:14px 14px 4px 14px;padding:9px 13px;transition:opacity .3s}
+.a{display:flex;gap:10px;align-items:flex-start}
+.av{flex:none;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9ee6e9,#3d5cb0 70%);display:grid;place-items:center;box-shadow:0 0 18px rgba(95,208,212,.55)}
+.av svg{width:18px;height:18px}
+.ans{background:#161f40;border-radius:4px 14px 14px 14px;padding:9px 13px;min-height:3em;color:#e6ebfb}
+.ans::after{content:"";display:inline-block;width:2px;height:1.05em;background:#5fd0d4;margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.q{color:#fff}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+@media(prefers-reduced-motion:reduce){.ans::after{display:none}html{scroll-behavior:auto}}
+.sgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);margin-top:30px}
+.sgrid p+p{margin-top:16px}
+.side{align-self:center}
+.loc{display:inline-block;margin:0 0 14px;background:var(--ink);color:#fff;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px}
+.me{margin:0 0 14px;position:relative}
+.me img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;object-position:50% 20%;border-radius:16px}
+.me figcaption{position:absolute;left:12px;bottom:12px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
+.stat{background:var(--bg);border-radius:14px;padding:18px}
+.stat strong{display:block;font:800 clamp(26px,3vw,34px)/1.1 "Red Hat Display",system-ui,sans-serif;white-space:nowrap}
+.stat span{color:var(--mut);font-size:14px}
+.stat:nth-child(1) strong,.stat:nth-child(3) strong{color:var(--b)}.stat:nth-child(2) strong,.stat:nth-child(4) strong{color:var(--y)}
+.stat:nth-child(2){background:var(--ink)}.stat:nth-child(2) span{color:#c9cede}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:30px 0 22px;padding-bottom:4px}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:none;color:#fff;font:600 15px "Red Hat Text",system-ui,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:var(--b);border-color:#fff}
+.tabs i{font-style:normal;opacity:.7;margin-left:6px}
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.case{background:var(--card);color:var(--ink);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 12px 30px rgba(10,20,70,.25)}
+.ill{background:#eef0f8;border-radius:12px;padding:8px 10px;margin:-4px 0 2px}
+.ill svg{display:block;width:100%;height:auto}
+.rec{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:700 14px/1.35 "Red Hat Text",system-ui,sans-serif;color:var(--ink);background:#fff3ee;border:1px solid #ffc9b6;border-radius:12px;padding:10px 12px;cursor:pointer}
+.rec img{flex:none;width:64px;height:auto;border:3px solid #fff;border-radius:3px;transform:rotate(-4deg);box-shadow:0 4px 10px rgba(18,24,43,.25)}
+.rec small{display:block;font-weight:600;color:var(--y);margin-top:2px}
+.rec:hover img{transform:rotate(0) scale(1.05)}
+.dip{display:block;margin:4px 0 12px;width:100%;height:auto;border:6px solid #fff;border-radius:4px;transform:rotate(-1.5deg);box-shadow:0 10px 24px rgba(18,24,43,.2);cursor:zoom-in}
+dialog{border:0;padding:0;background:none;max-width:min(94vw,1200px)}
+.dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:center}
+.dgrid figure{margin:0}.dgrid figcaption{color:#fff;font-size:14px;margin-top:8px;text-align:center}
+@media(max-width:700px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+dialog::backdrop{background:rgba(18,24,43,.94)}
+dialog img{display:block;width:100%;height:auto;border:8px solid #fff;border-radius:6px}
+dialog button{margin:12px auto 0;display:block;min-height:44px;padding:0 22px;border-radius:999px;border:0;background:var(--y);color:var(--ink);font:700 15px "Red Hat Text",system-ui,sans-serif;cursor:pointer}
+.kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:-2px}
+.kp div{border-left:3px solid var(--b);padding:2px 0 2px 10px}
+.kp b{display:block;font:800 24px/1.1 "Red Hat Display",system-ui,sans-serif;color:var(--b);white-space:nowrap}
+.kp span{font-size:13px;color:var(--mut);line-height:1.35;display:block}
+.ev{margin:6px 0 0;padding:0;list-style:none}.ev li{padding:8px 0;border-top:1px solid #e4e2dc}.ev li:first-child{border-top:0}.ev b{color:var(--b);margin-right:4px;white-space:nowrap}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mut)}
+.big{font:800 clamp(40px,5vw,54px)/1 "Red Hat Display",system-ui,sans-serif;white-space:nowrap}
+.big small{display:block;font:500 14px/1.4 "Red Hat Text",system-ui,sans-serif;color:var(--mut);white-space:normal;margin-top:6px}
+.case p{color:var(--mut)}
+.case .chip{background:var(--paper)}
+details{border-top:1px solid #e4e2dc;padding-top:10px;margin-top:auto}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--b)}
+details dl{margin:6px 0 0}
+details dt{font-weight:700;margin-top:12px;font-family:"Red Hat Display",system-ui,sans-serif}
+details dd{margin:4px 0 0;color:var(--mut);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.step{background:rgba(255,255,255,.55);border-radius:14px;padding:20px;border-top:4px solid var(--sc)}
+.step p{color:var(--mut);margin-top:8px;font-size:15px}
+.quote{margin-top:42px;font:600 clamp(20px,2.4vw,28px)/1.35 "Red Hat Display",system-ui,sans-serif;max-width:40ch;border-left:4px solid var(--y);padding-left:20px;color:var(--b)}
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.now article{background:#1d2540;border-radius:16px;padding:22px}
+.now .st{font-size:13px;color:#ffb39a;font-weight:700}
+.now p{color:#c9cede;margin-top:8px;font-size:15px}
+.tgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,64px);margin-top:30px}
+.job{position:relative;padding:0 0 28px 26px;border-left:2px solid var(--line)}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--y)}
+.job .when{font-size:14px;color:var(--mut);white-space:nowrap}
+.job .org{color:var(--b);font-size:15px;margin-top:2px;font-weight:600}
+.job ul{margin:10px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.job li+li{margin-top:5px}
+aside{background:var(--bg);border-radius:16px;padding:22px;align-self:start}
+aside h3{margin:0 0 10px}aside h3:not(:first-child){margin-top:28px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-bottom:1px solid var(--line)}
+aside li span{display:block;font-size:14px;color:var(--mut)}
+aside .chip{background:var(--paper)}
+.contact{background:var(--y);color:var(--ink)}
+.contact .kick{color:var(--ink)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid rgba(18,24,43,.3);text-decoration:none;font-weight:700}
+.clist span{font-weight:400}
+footer{padding:22px max(5vw,16px);color:#c9cede;font-size:14px;background:var(--ink)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.hgrid,.sgrid,.tgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.now{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fig{min-height:0}.scr{aspect-ratio:auto;min-height:320px}.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top" aria-label="Anderson Medeiros Santana, início">AMS<span>.</span></a>
+  <div class="links">
+    <a href="#sobre">Sobre</a><a href="#cases">Cases</a><a href="#abordagem">Abordagem</a><a href="#agora">Agora</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a>
+  </div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <h1 class="name">Anderson Medeiros <span>Santana</span></h1>
+  <div class="hgrid">
+    <div>
+      <p class="role">Analista de Produtos · Business Analyst · <span style="white-space:nowrap">Pré-vendas B2B</span></p>
+      <p class="tag">Conduzo produtos B2B da estratégia à execução, com retorno mensurável para o negócio.</p>
+      <div class="ctas">
+        <a class="btn p" href="#cases">Ver cases</a>
+        <a class="btn" href="https://www.linkedin.com/in/andersonmsantana" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <div class="chips">
+        <span class="chip">10+ anos em B2B regulado</span><span class="chip">Discovery e backlog</span><span class="chip">Requisitos e QA/UAT</span><span class="chip">IA em produtos, processos e automações</span>
+      </div>
+    </div>
+    <div class="fig">
+      <div class="lap" aria-label="Simulação de um agente virtual de IA respondendo dúvidas do time comercial">
+        <div class="scr">
+          <div class="bar"><i></i><i></i><i></i>Agente virtual · portfólio B2B<b>● online</b></div>
+          <div class="chat">
+            <div class="q" id="q"></div>
+            <div class="a"><span class="av"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/><circle cx="19" cy="19" r="2"/></svg></span><div class="ans" id="ans"></div></div>
+          </div>
+        </div>
+        <div class="base"></div>
+      </div>
+      <p class="note">Simulação ilustrativa do tipo de agente em que atuei como autoridade de domínio.</p>
+    </div>
+  </div>
+</div></header>
+
+<section class="band paper" id="sobre"><div class="wrap">
+  <div class="sgrid" style="margin-top:0">
+    <div><p class="kick">Quem sou eu</p>
+  <h2>Estratégia de produto com rigor técnico e disciplina financeira.</h2>
+    <div class="lead" style="margin-top:28px">
+      <p>Sou engenheiro de controle e automação e passei os últimos dez anos em operações B2B reguladas, alternando entre dois lados da mesa: desenhando soluções técnicas em pré-vendas e, depois, cuidando de portfólio, regras de negócio e lançamentos como analista de negócios e de produtos.</p>
+      <p>Fui responsável por uma linha de conectividade corporativa que respondia por cerca de um terço da receita de conectividade B2B da empresa. Ali aprendi que decisão de produto boa quase sempre aparece no caixa, seja como CapEx que deixou de sair, seja como receita que entrou antes.</p>
+      <p>Hoje atuo como consultor de produtos e processos B2B, aplicando IA a produtos, processos e automações que antes dependiam de planilhas paralelas e de muita gente.</p>
+    </div></div>
+    <div class="side">
+    <p class="loc">Porto Alegre e região, RS · presencial, remoto ou híbrido</p>
+    <div class="stats">
+      <div class="stat"><strong>10+ anos</strong><span>em produto, negócios e pré-vendas B2B</span></div>
+      <div class="stat"><strong>R$ 18 MM+</strong><span>em CapEx evitado e savings</span></div>
+      <div class="stat"><strong>2 produtos</strong><span>B2B lançados, do discovery ao go-to-market</span></div>
+      <div class="stat"><strong>2 agentes</strong><span>de IA generativa apoiados na minha base de conhecimento e regras de negócio</span></div>
+    </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band cobalt" id="cases"><div class="wrap">
+  <p class="kick">Cases</p>
+  <h2>Decisões reais, com o resultado que elas deixaram.</h2>
+  <p class="lead">Resultados de projetos reais, apresentados sem identificar empresas, clientes ou produtos, conforme a confidencialidade de cada contrato.</p>
+  <div class="tabs" role="tablist" aria-label="Filtrar cases" id="tabs"></div>
+  <div class="cases" id="list"></div>
+</div></section>
+
+<section class="band" id="abordagem"><div class="wrap">
+  <p class="kick">Abordagem</p>
+  <h2>Do diagnóstico à operação, com método e governança.</h2>
+  <div class="steps">
+    <div class="step" style="--sc:var(--b)"><h3>Entender a dor e a regra</h3><p>Discovery com quem vende, quem entrega e quem paga. Edital, contrato e SLA entram aqui, antes de qualquer solução.</p></div>
+    <div class="step" style="--sc:var(--c)"><h3>Fazer a conta antes</h3><p>Faço a modelagem financeira de CapEx, margem, payback e TIR e valido com Pricing e Financeiro para saber se a ideia se paga. Priorizo com Impacto x Esforço e MoSCoW.</p></div>
+    <div class="step" style="--sc:var(--y)"><h3>Deixar claro para o time</h3><p>Requisitos, regras de negócio, AS-IS e TO-BE, critérios de aceite. Engenharia e Financeiro validam antes de ir para o backlog.</p></div>
+    <div class="step" style="--sc:var(--r)"><h3>Provar que funciona</h3><p>Homologação com os usuários (UAT) e treinamento de quem vai usar. Entrega que ninguém usa não conta como entrega.</p></div>
+  </div>
+  <p class="quote">Pré-vendas técnica bem feita é consultoria de negócio vestida de proposta comercial. Levei essa ideia para produto e nunca mais larguei.</p>
+</div></section>
+
+<section class="band ink" id="agora"><div class="wrap">
+  <p class="kick">Agora</p>
+  <h2>O que estou estudando e construindo</h2>
+  <div class="now">
+    <article><p class="st">Em preparação</p><h3>PSPO I</h3><p>Formalizando a prática de backlog e priorização que já exercia, com o vocabulário do Scrum.org.</p></article>
+    <article><p class="st">Piloto em ajuste</p><h3>Automação para uma oficina</h3><p>Fluxo em n8n para agendamento, pedido de peças e pós-venda de uma oficina de carros de alto padrão.</p></article>
+    <article><p class="st">No dia a dia</p><h3>IA aplicada a produtos, processos e automações</h3><p>Agentes e automações com IA para acelerar análises de produto, rotinas operacionais e decisões comerciais, sempre com uma pessoa validando a regra.</p></article>
+  </div>
+</div></section>
+
+<section class="band paper" id="trajetoria"><div class="wrap">
+  <p class="kick">Trajetória</p>
+  <h2>Experiência e formação</h2>
+  <div class="tgrid">
+    <div>
+      <div class="job"><p class="when">nov 2025 a atual</p><h3>Consultor de Produtos e Processos B2B</h3><p class="org">Autônomo</p>
+        <ul><li>Consultoria em produtos de conectividade e em IA aplicada a produtos, processos e automações</li><li>Projeto de automação em n8n para oficina mecânica, em fase piloto</li></ul></div>
+      <div class="job"><p class="when">mar 2022 a nov 2025</p><h3>Analista de Negócios Sênior → Analista de Produtos</h3><p class="org">Operadora de telecom B2B de grande porte</p>
+        <ul><li>Responsável pela linha de conectividade corporativa avançada, cerca de um terço da receita de conectividade B2B</li><li>Governança de portfólio com R$ 15 MM em CapEx evitado e R$ 3,3 MM em savings</li><li>Lançamento de 2 produtos, um deles em parceria com operadora de rede neutra</li><li>Requisitos e regras de negócio no CRM de vendas, com QA/UAT e treinamento</li><li>Corresponsável por iniciativas de IA generativa para análise de produtos e apoio à decisão</li></ul></div>
+      <div class="job"><p class="when">abr 2017 a fev 2022</p><h3>Pré-vendas Júnior → Pleno</h3><p class="org">Arquitetura de soluções B2B, mesma operadora</p>
+        <ul><li>Propostas consultivas para clientes corporativos e governo, incluindo leitura de editais e termos de referência</li><li>Desenho e dimensionamento com Cisco, Fortinet, Palo Alto, Aruba, Meraki e Huawei; GPON, XGS-PON e Metro Ethernet</li><li>Reconhecido como Pré-vendas Destaque, Categoria Diamante</li></ul></div>
+      <div class="job" style="padding-bottom:0"><p class="when">nov 2014 a mai 2016</p><h3>Gestor Técnico</h3><p class="org">Empresa de telecom e TI de pequeno porte</p>
+        <ul><li>Núcleo de gestão com mais dois colegas, liderando equipe de 3 pessoas</li><li>Base de clientes +188% e receita recorrente de R$ 7,5 mil para R$ 21,6 mil por mês</li></ul></div>
+    </div>
+    <aside>
+      <h3>Formação</h3>
+      <ul><li>MBA em Liderança, Gestão de Equipes e Produtividade<span>PUCRS · 2024</span></li><li>Engenharia de Controle e Automação<span>PUCRS · 2014</span></li></ul>
+      <h3>Reconhecimentos</h3>
+      <img class="dip" src="diploma.jpg" alt="Diploma de Amigo da 3ª Região Militar concedido a Anderson Medeiros Santana em 17 de julho de 2025" width="900" height="694" data-dip>
+      <ul><li>Diploma de Amigo da 3ª Região Militar<span>Exército Brasileiro · 2025 · conectividade emergencial nas enchentes de 2024</span></li><li>Pré-vendas Destaque, Categoria Diamante<span>Conversão de projetos em receita</span></li></ul>
+      <h3>Certificações e cursos</h3>
+      <ul><li>Microsoft Azure Fundamentals (AZ-900)<span>Microsoft · 2021</span></li><li>Gestão Ágil 2.0<span>MindMaster · 2026</span></li></ul>
+      <h3>Idiomas</h3>
+      <ul><li>Português<span>Nativo</span></li><li>LIBRAS<span>Fluente</span></li><li>Inglês<span>Intermediário</span></li></ul>
+      <h3>Ferramentas</h3>
+      <div class="chips" style="margin-top:0"><span class="chip">Jira</span><span class="chip">Azure DevOps</span><span class="chip">Trello</span><span class="chip">Power BI</span><span class="chip">CRM e ERP</span><span class="chip">n8n</span><span class="chip">MS Project</span><span class="chip">Miro</span><span class="chip">IA Generativa</span></div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band contact" id="contato"><div class="wrap cgrid">
+  <div><p class="kick">Contato</p><h2>Tem um produto B2B com regra difícil? Vamos conversar.</h2></div>
+  <div class="clist">
+    <a href="mailto:eng.amsantana@gmail.com">E-mail <span>eng.amsantana@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/andersonmsantana" target="_blank" rel="noopener">LinkedIn <span>in/andersonmsantana ↗</span></a>
+    <div>Base <span>Porto Alegre e região, RS</span></div>
+    <div>Modelo <span>Presencial, remoto ou híbrido</span></div>
+  </div>
+</div></section>
+
+<dialog id="dlg" aria-label="Diploma de Amigo da 3ª Região Militar"><div class="dgrid"><figure><img src="diploma.jpg" alt="Diploma de Amigo da 3ª Região Militar concedido a Anderson Medeiros Santana em 17 de julho de 2025"><figcaption>Diploma, 17 de julho de 2025</figcaption></figure><figure><img src="cerimonia.jpg" alt="Anderson cumprimentando o coronel que entregou a homenagem na cerimônia da 3ª Região Militar em Porto Alegre"><figcaption>Cerimônia de entrega, Porto Alegre</figcaption></figure></div><button type="button" id="dlgx">Fechar</button></dialog>
+<footer><div class="wrap"><span>© 2026 Anderson Medeiros Santana</span><a href="#top">Voltar ao topo ↑</a></div></footer>
+
+<script>
+{
+const convo=[
+["Preciso de aprovação para reaproveitar o roteador do contrato anterior?","Não precisa. O equipamento está em estoque e o reaproveitamento já está previsto no kit da solução. CapEx novo nesta proposta: zero."],
+["Esse desconto ainda cabe na minha alçada?","Cabe. Margem e payback estão dentro da faixa do fluxo ágil, então a proposta segue sem aprovador adicional."],
+["Qual solução atende uma filial com 500 Mbps e firewall?","Pela regra de portfólio validada: internet dedicada com SD-WAN e firewall integrado. Checagem técnica de atendimento aprovada para o endereço."]
+];
+const q=document.getElementById("q"),ans=document.getElementById("ans");
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{
+  if(still){q.textContent=convo[0][0];ans.textContent=convo[0][1];return}
+  for(let i=0;;i=(i+1)%convo.length){
+    const [p,r]=convo[i];
+    q.style.opacity=0;ans.textContent="";await wait(350);
+    q.textContent=p;q.style.opacity=1;await wait(900);
+    for(const ch of r){ans.textContent+=ch;await wait(ch=="."||ch==","?180:26)}
+    await wait(3200);
+  }
+})();
+const B="#1f3fd6",O="#ff5b2e",T="#0c7f86",K="#12182b",M="#6b7185",L="#c9cee6";
+const tx=(x,y,t,c=M,a="start",w=500,sz=11)=>`<text x="${x}" y="${y}" fill="${c}" font-size="${sz}" font-weight="${w}" text-anchor="${a}" font-family="Red Hat Text,system-ui,sans-serif">${t}</text>`;
+const ILL={
+capex:()=>{let b="";[30,38,44,52,58].forEach((h,i)=>b+=`<rect x="${20+i*34}" y="${110-h}" width="22" height="${h}" rx="3" fill="${L}"/>`);
+ return b+`<line x1="128" y1="10" x2="128" y2="112" stroke="${K}" stroke-dasharray="3 3"/>`+tx(132,124,"decisão",K,"start",700)+
+ `<path d="M128 56 C190 46 240 28 300 14" fill="none" stroke="${O}" stroke-width="2.5" stroke-dasharray="6 5"/><path d="M128 56 C190 60 240 64 300 66" fill="none" stroke="${B}" stroke-width="3"/>`+
+ tx(232,24,"sem decisão",O,"end",600)+tx(300,82,"com decisão",B,"end",700)},
+funil:()=>{const st=["Discovery","Construção","Homologação","Go-to-market"],c=["#c9d2fb","#8ea2f2","#5571e6",B];
+ return st.map((t,i)=>{const w=280-i*46,x=(320-w)/2,y=8+i*29;return `<rect x="${x}" y="${y}" width="${w}" height="24" rx="5" fill="${c[i]}"/>`+tx(160,y+16,t,i>1?"#fff":K,"middle",700)}).join("")},
+crm:()=>{const box=(x,y,w,t,c)=>`<rect x="${x}" y="${y}" width="${w}" height="22" rx="5" fill="${c}"/>`+tx(x+w/2,y+15,t,"#fff","middle",600,10);
+ return tx(8,22,"Antes",M,"start",700)+box(52,8,262,"fluxo único para todo projeto",M)+
+ tx(8,72,"Depois",K,"start",700)+`<path d="M52 77 H70 M70 62 V92" stroke="${K}" fill="none"/>`+box(78,50,236,"fluxo ágil · projetos padronizados",T)+box(78,82,236,"fluxo completo · projetos sob medida",B)+tx(314,124,"−26% retrabalho",O,"end",800,12)},
+ia:()=>{const n=(x,y,t,c)=>`<line x1="160" y1="70" x2="${x}" y2="${y}" stroke="${L}" stroke-width="2"/><rect x="${x-(t.length*3.2+12)}" y="${y-12}" width="${t.length*6.4+24}" height="24" rx="12" fill="#fff" stroke="${c}" stroke-width="1.5"/>`+tx(x,y+4,t,K,"middle",600,10.5);
+ return n(160,14,"validação de regras",O)+n(70,112,"time comercial",B)+n(236,112,"kickoff e campo",T)+`<circle cx="160" cy="70" r="22" fill="${B}"/>`+tx(160,75,"IA","#fff","middle",800,14)},
+varejo:()=>{let d="";for(let r=0;r<5;r++)for(let c=0;c<13;c++){const off=(r*13+c)%7==3;d+=`<rect x="${100+c*16}" y="${14+r*20}" width="10" height="10" rx="2" fill="${off?L:B}"/>`}
+ return `<path d="M44 112 L56 40 L68 112 Z" fill="none" stroke="${K}" stroke-width="2"/><circle cx="56" cy="36" r="4" fill="${O}"/><path d="M40 26 A22 22 0 0 1 72 26 M32 18 A34 34 0 0 1 80 18" fill="none" stroke="${O}" stroke-width="2"/>`+d+tx(100,126,"~10 mil lojas conectadas por IoT/M2M",M,"start",600,10.5)},
+fwa:()=>{let p="";[40,100,160,220,280].forEach((x,i)=>{const y=62+(i%2)*10;p+=`<rect x="${x-9}" y="${y}" width="18" height="16" rx="3" fill="${B}"/><path d="M${x-12} ${y-6} A14 14 0 0 1 ${x+12} ${y-6} M${x-19} ${y-13} A24 24 0 0 1 ${x+19} ${y-13}" fill="none" stroke="${T}" stroke-width="2"/>`});
+ return p+`<path d="M0 104 Q40 94 80 104 T160 104 T240 104 T320 104 V130 H0 Z" fill="#9db7ee" opacity=".7"/><path d="M0 114 Q40 106 80 114 T160 114 T240 114 T320 114 V130 H0 Z" fill="#6f92e0"/>`+tx(8,20,"5 pontos FWA em 5G",K,"start",700)},
+growth:()=>`<path d="M20 110 C90 108 150 96 200 70 S270 24 300 16" fill="none" stroke="${O}" stroke-width="3"/><path d="M20 110 C90 108 150 96 200 70 S270 24 300 16 V116 H20 Z" fill="${O}" opacity=".12"/><circle cx="20" cy="110" r="5" fill="${K}"/><circle cx="300" cy="16" r="6" fill="${O}"/>`+tx(28,126,"R$ 7,5 mil/mês",K,"start",700)+tx(300,104,"R$ 21,6 mil/mês",K,"end",700)
+};
+const ill=k=>`<div class="ill" aria-hidden="true"><svg viewBox="0 0 320 130">${ILL[k]()}</svg></div>`;
+const cats={prod:"Produto e negócio",pre:"Pré-vendas",ia:"IA e processos",ges:"Gestão"};
+const cases=[
+{c:"prod",when:"2022 a 2025",fig:"capex",big:"R$ 15 MM",sub:"em CapEx evitado (avoidance), validado pelo Financeiro",kp:[["−73%","no CapEx médio por oferta"],["R$ 3,3 MM","em savings em 6 meses, validados pelo Financeiro"]],ev:[["R$ 15 MM","CapEx avoidance identificado como desdobramento do levantamento dos R$ 3,3 MM, no mesmo período: equipamentos já disponíveis destinados aos projetos no lugar de compra nova. Validado pelo Financeiro."],["−73%","CapEx médio por oferta antes e depois da revisão dos kits, em todas as ofertas vigentes e novas de conectividade, voz e segurança, com atualização de custos em cadência contínua. Apresentado ao conselho, às diretorias, ao Pricing e ao Financeiro, e incorporado às negociações como ganho de competitividade."],["R$ 3,3 MM","Savings apurados por mim a partir das entradas e saídas de equipamentos. Era uma meta individual definida com a liderança e o Financeiro, e o resultado foi validado pelo Financeiro e pela Logística."]],col:"var(--y)",t:"Governança de portfólio que evitou CapEx sem travar vendas",s:"Recalibrei o CapEx das ofertas com modelagem financeira, junto com Pricing e Financeiro, e dei uso a equipamentos já disponíveis em estoque.",
+ctx:"Portfólio de conectividade corporativa em operadora B2B de grande porte, com autonomia para aprovar isenções e descontos em propostas de alto valor. O portfólio crescia com novas soluções de telecom e TI, e o CapEx das ofertas precisava acompanhar esse ritmo.",
+dec:"Conduzi um estudo do portfólio e a modelagem financeira das ofertas, junto com Pricing e Financeiro, para recalibrar o CapEx das planilhas de ofertas e das novas soluções. Revisei os kits de eletrônicas e o CapEx médio usado nas viabilidades de rede e mapeei equipamentos em estoque que podiam atender projetos em campo, viabilizando o uso deles em parceria com Engenharia e Homologação.",
+res:"O levantamento de entradas e saídas de equipamentos gerou R$ 3,3 MM em savings em 6 meses e, como desdobramento, R$ 15 MM em CapEx evitado com o aproveitamento de equipamentos já disponíveis. Com a base de eletrônicas revisada na precificação, o CapEx médio das ofertas caiu 73%, sem perder competitividade comercial.",k:["Governança de portfólio","Modelagem financeira","Precificação"]},
+{c:"prod",when:"2022 a 2025",fig:"funil",big:"R$ 4,4 MM",sub:"por ano em potencial de receita recorrente",col:"var(--c)",t:"Dois produtos B2B, do discovery ao go-to-market",s:"Duas frentes em paralelo, uma delas construída com uma operadora de rede neutra parceira.",
+ctx:"Duas oportunidades vindas de discovery, sem backlog estruturado nem critérios de aceite, em ambiente regulado.",
+dec:"Validei as dores com clientes, priorizei requisitos das duas frentes e acompanhei a construção com Tecnologia e Engenharia. No produto com a parceira, integrei portfólio e CRM entre as duas empresas e ajustei viabilidade, input comercial e contratação às regras dela e aos processos internos da empresa. Estruturei os ciclos de QA e UAT antes do lançamento.",
+res:"2 produtos lançados, com potencial combinado de R$ 4,4 milhões por ano em receita recorrente.",k:["Discovery","Backlog","QA/UAT","Parcerias"]},
+{c:"prod",when:"2022 a 2025",fig:"crm",big:"−26%",sub:"de retrabalho · payback 18% melhor",col:"var(--y)",t:"Redesenho do fluxo de vendas no CRM",s:"Requisitos, regras de negócio e faixas de aprovação refeitos para um CRM usado por vendas, backoffice, pré-vendas e engenharia.",
+ctx:"Fluxo único para projetos simples e complexos, muita re-precificação, propostas refeitas e aprovadores demais em cada negociação.",
+dec:"Mapeei AS-IS e TO-BE, criei um fluxo ágil para projetos padronizados e um completo para os sob medida, ajustei, junto ao Financeiro, as faixas de aprovação por margem, payback, CapEx, ROI e TIR e dei mais autonomia ao comercial com regras no sistema. Integrações com ERP e sistema de validação técnica. Conduzi QA/UAT e treinei os times sem afetar projetos paralelos.",
+res:"26% menos retrabalho e 18% de melhora no payback das negociações, com menos aprovadores envolvidos.",k:["Requisitos","AS-IS / TO-BE","Regras de negócio","CRM"]},
+{c:"ia",when:"2022 a 2025",fig:"ia",big:"2 agentes",sub:"de IA complementares, com regra de negócio validada",col:"var(--b)",t:"Agentes de IA generativa para vendas e implantação B2B",s:"Participei da criação de dois agentes complementares: um para as dúvidas técnicas do time comercial e outro para definir equipamentos no kickoff.",
+ctx:"Vendedores em campo abriam vários sistemas ou acionavam backoffice, pré-vendas, arquitetos de soluções ou a squad de produtos para tirar dúvidas técnicas no meio da negociação.",
+dec:"Fui a autoridade de domínio do agente de dúvidas técnicas e validei regras e fluxos de resposta com a squad de desenvolvimento. Um segundo agente usou a minha base de conhecimento de eletrônicas e soluções (planilhas e documentos) para automatizar a lista de equipamentos no kickoff e indicar qual eletrônica o CD local deveria liberar ao técnico de campo. São agentes distintos e complementares, e essa segunda capacidade foi depois incorporada ao agente de dúvidas técnicas.",
+res:"Time comercial mais ágil e independente nas negociações e kickoff mais eficiente, com entrega antecipada e CapEx evitado na destinação de equipamentos, sempre com governança sobre o que os agentes respondem.",k:["IA generativa","Governança","Autoridade de domínio"]},
+{c:"pre",when:"2017 a 2022",fig:"varejo",big:"15 mil",sub:"chips M2M na contratação inicial",col:"var(--c)",t:"Pagamentos no ar em um polo varejista de 10 mil lojas",s:"Proposta consultiva para um polo com falhas de cobertura nas máquinas de cartão.",
+ctx:"Cerca de 10.000 lojas com máquinas de cartão caindo por falta de cobertura, e venda perdida a cada falha.",
+dec:"Desenhei uma solução integrada com SIM Card IoT/M2M multiroaming, Wi-Fi inteligente e SD-WAN com firewall, do levantamento de requisitos e SLAs à precificação, modelagem financeira e apresentação executiva, junto com Comercial, Engenharia e Tecnologia.",
+res:"Negociação convertida com cerca de 15.000 chips M2M já na contratação inicial.",k:["Arquitetura de soluções","IoT/M2M","SD-WAN"]},
+{c:"pre",when:"2024",fig:"fwa",big:"5 pontos",sub:"de conectividade emergencial em 5G",col:"var(--y)",t:"Conectividade emergencial nas enchentes do RS",s:"Solução FWA com rede 5G para manter um cliente operando durante as enchentes de 2024.",
+ctx:"Enchentes de 2024 no Vale do Taquari, no Rio Grande do Sul, e um cliente que precisava de conectividade rápida enquanto a região se recuperava.",
+dec:"Defini a solução com FWA e MVNO 5G, alinhei a entrega com os gerentes de projeto e o cliente e garanti a configuração correta dos equipamentos. A instalação em campo ficou com a equipe técnica.",
+res:"Atendimento emergencial estruturado com 5 equipamentos FWA em pleno período de crise. Em 2025, o trabalho e o senso de urgência foram reconhecidos pelo Exército Brasileiro com o Diploma de Amigo da 3ª Região Militar.",rec:"Diploma de Amigo da 3ª Região Militar · Exército Brasileiro, 2025",k:["FWA / 5G","Solução emergencial","Stakeholders"]},
+{c:"ges",when:"2014 a 2016",fig:"growth",big:"+188%",sub:"na base de clientes em pouco mais de 1 ano",col:"var(--r)",t:"Crescimento em pequena escala, sem processo formal",s:"Gestão técnica de uma empresa pequena de telecom e TI, decidindo com o dado que existia.",
+ctx:"Núcleo de gestão com mais dois colegas, equipe de 3 pessoas, sem squad de produto e sem processo definido.",
+dec:"Priorizei com o dado disponível, não com o dado ideal, em ciclos curtos semana a semana, a partir do contato direto com a dor de cada cliente.",
+res:"Base de clientes 188% maior e receita recorrente de R$ 7,5 mil para R$ 21,6 mil por mês.",k:["Gestão","Priorização","Liderança"]}
+];
+const tabs=document.getElementById("tabs"),list=document.getElementById("list");
+const keys=["all",...Object.keys(cats)];
+let cur="all";
+const render=()=>{
+  tabs.innerHTML=keys.map(k=>{const n=k=="all"?cases.length:cases.filter(x=>x.c==k).length;return `<button role="tab" aria-selected="${k==cur}" data-k="${k}">${k=="all"?"Todos":cats[k]}<i>${n}</i></button>`}).join("");
+  list.innerHTML=cases.filter(x=>cur=="all"||x.c==cur).map(x=>`<article class="case">${ill(x.fig)}<div class="meta"><span>${cats[x.c]}</span><span>${x.when}</span></div><div class="big" style="color:${x.col}">${x.big}<small>${x.sub}</small></div>${x.kp?`<div class="kp">${x.kp.map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join("")}</div>`:""}<h3>${x.t}</h3>${x.rec?`<button class="rec" type="button" data-dip><img src="diploma.jpg" alt="" width="64" height="49"><span>${x.rec}<small>Ver diploma e cerimônia</small></span></button>`:""}<p>${x.s}</p><div class="chips">${x.k.map(k=>`<span class="chip">${k}</span>`).join("")}</div><details><summary>Ver contexto, decisão e resultado</summary><dl><dt>Contexto</dt><dd>${x.ctx}</dd><dt>O que eu decidi</dt><dd>${x.dec}</dd><dt>Resultado</dt><dd>${x.res}</dd>${x.ev?`<dt>Como os números foram medidos</dt><dd><ul class="ev">${x.ev.map(([v,t])=>`<li><b>${v}</b> ${t}</li>`).join("")}</ul></dd>`:""}</dl></details></article>`).join("");
+};
+const dlg=document.getElementById("dlg");
+document.addEventListener("click",e=>{if(e.target.closest("[data-dip]")){try{dlg.showModal()}catch(_){dlg.setAttribute("open","")}}});
+document.getElementById("dlgx").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;render()});
+render();
+}
+</script>
+</body>
+</html>
